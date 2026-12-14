@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  A little curious about everything and interested in like a lot of things.
+  A lil curious about everything .
 </p>
 
 <div align="center">
@@ -48,42 +48,42 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </div>
 
-<h2 align="center">★ LEVEL 03 : ACTIVE MISSIONS ★</h2>
+<h2 align="center">★ LEVEL 03 : PROJECT ARCADE ★</h2>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🕹️ TECH LORE</h3>
-      A project exploring technology trends and their stories.<br/><br/>
-      <strong>MISSION STATUS:</strong> Built<br/>
-      <a href="https://github.com/dhanuszsu">Explore my GitHub →</a>
+      <h3>👜 THE BIRKIN INDEX</h3>
+      A data-driven exploration of the luxury resale market, focusing on Hermès Birkin bags and resale price prediction.
+
+      <br/><br/>
+      <strong>STATUS:</strong> 🟢 IN PROGRESS
     </td>
     <td width="50%" valign="top">
-      <h3>🛡️ VEIL AI</h3>
-      A privacy-focused browser-agent concept that aims to redact personal information locally.<br/><br/>
-      <strong>MISSION STATUS:</strong> Project<br/>
-      <a href="https://github.com/dhanuszsu">Explore my GitHub →</a>
+      <h3>🎮 TECH LORE</h3>
+      A creative exploration of technology, trends and the stories behind them.
+
+      <br/><br/>
+      <strong>STATUS:</strong> ✨ COMPLETED
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🖼️ FRAMEEE</h3>
-      A creative project in my portfolio.<br/><br/>
-      <strong>MISSION STATUS:</strong> Portfolio project
+      <h3>🌼 POO (பூ)</h3>
+      One of my creative projects.
+
+      <br/><br/>
+      <strong>STATUS:</strong> ✨ COMPLETED
     </td>
     <td width="50%" valign="top">
-      <h3>🌼 POO (பூ)</h3>
-      A project in my portfolio.<br/><br/>
-      <strong>MISSION STATUS:</strong> Portfolio project
+      <h3>🖼️ FRAMEEE</h3>
+      One of my creative projects.
+
+      <br/><br/>
+      <strong>STATUS:</strong> ✨ COMPLETED
     </td>
   </tr>
 </table>
-
-<p align="center"><em>Replace the project descriptions and links above with each project's repository or live demo.</em></p>
-
-<div align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</div>
 
 <h2 align="center">★ LEVEL 04 : ACHIEVEMENTS UNLOCKED ★</h2>
 
