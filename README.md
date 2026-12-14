@@ -108,28 +108,28 @@
 
 <div align="center">
   <img
-    src="https://streak-stats.demolab.com?user=dhanuszsu&hide_border=true&background=050505&ring=fe0192&fire=5a5efa&currStreakLabel=2fd78b&sideLabels=fdb3d7&dates=5a5efa"
-    alt="GitHub contribution streak"
-    width="70%"
-  />
+  src="https://streak-stats.demolab.com?user=dhanuszsu&hide_border=true&background=050505&ring=fe0192&fire=5a5efa&currStreakNum=fdb3d7&sideNums=fdb3d7&currStreakLabel=2fd78b&sideLabels=fdb3d7&dates=5a5efa&stroke=5a5efa"
+  alt="GitHub contribution streak"
+  width="70%"
+/>
 </div>
 
 <div align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </div>
 
-<h2 align="center">★ PLAYER 01 : CONNECT ★</h2>
+<h2 align="center">★ CONNECT ★</h2>
 
 <p align="center">
   <a href="https://github.com/dhanuszsu">
     <img src="https://img.shields.io/badge/GitHub-visit_profile-11111b?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub"/>
   </a>
   <!-- Replace the # with your LinkedIn profile URL -->
-  <a href="#">
+  <a href="https://www.linkedin.com/in/dhanushri-a-5094b6395/">
     <img src="https://img.shields.io/badge/LinkedIn-connect-11111b?style=for-the-badge&logo=linkedin&logoColor=5a5efa" alt="LinkedIn"/>
   </a>
   <!-- Replace the email placeholder with your public contact email -->
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="dhanushriakilan@gmail.com">
     <img src="https://img.shields.io/badge/Email-say_hello-11111b?style=for-the-badge&logo=gmail&logoColor=fe0192" alt="Email"/>
   </a>
 </p>
