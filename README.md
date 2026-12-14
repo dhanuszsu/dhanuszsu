@@ -129,9 +129,9 @@
     <img src="https://img.shields.io/badge/LinkedIn-connect-11111b?style=for-the-badge&logo=linkedin&logoColor=5a5efa" alt="LinkedIn"/>
   </a>
   <!-- Replace the email placeholder with your public contact email -->
-  <a href="dhanushriakilan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-say_hello-11111b?style=for-the-badge&logo=gmail&logoColor=fe0192" alt="Email"/>
-  </a>
+  <a href="mailto:dhanushriakilan@gmail.com">
+  <img src="https://img.shields.io/badge/Email-say_hello-050505?style=for-the-badge&logo=gmail&logoColor=FE0192" alt="Email"/>
+</a>
 </p>
 
 <div align="center">
