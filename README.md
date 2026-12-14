@@ -68,13 +68,13 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🌼 POO (பூ)</h3>
-      A creative project showcasing my ideas and work.
+      A hand-tracking flower garden where gestures bring flowers to life. 
       <br><br>
       <strong>STATUS:</strong> ✨ COMPLETED
     </td>
     <td width="50%" valign="top">
       <h3>🖼️ FRAMEEE</h3>
-      A creative project showcasing my ideas and work.
+      A browser-based photo booth.
       <br><br>
       <strong>STATUS:</strong> ✨ COMPLETED
     </td>
