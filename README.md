@@ -50,36 +50,35 @@
 
 <h2 align="center">★ LEVEL 03 : PROJECT ARCADE ★</h2>
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3>👜 THE BIRKIN INDEX</h3>
       A data-driven exploration of the luxury resale market, focusing on Hermès Birkin bags and resale price prediction.
-
-      <br/><br/>
+      <br><br>
       <strong>STATUS:</strong> 🟢 IN PROGRESS
     </td>
+
     <td width="50%" valign="top">
       <h3>🎮 TECH LORE</h3>
       A creative exploration of technology, trends and the stories behind them.
-
-      <br/><br/>
+      <br><br>
       <strong>STATUS:</strong> ✨ COMPLETED
     </td>
   </tr>
+
   <tr>
     <td width="50%" valign="top">
       <h3>🌼 POO (பூ)</h3>
-      One of my creative projects.
-
-      <br/><br/>
+      A creative project showcasing my ideas and work.
+      <br><br>
       <strong>STATUS:</strong> ✨ COMPLETED
     </td>
+
     <td width="50%" valign="top">
       <h3>🖼️ FRAMEEE</h3>
-      One of my creative projects.
-
-      <br/><br/>
+      A creative project showcasing my ideas and work.
+      <br><br>
       <strong>STATUS:</strong> ✨ COMPLETED
     </td>
   </tr>
