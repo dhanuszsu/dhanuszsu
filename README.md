@@ -58,7 +58,6 @@
       <br><br>
       <strong>STATUS:</strong> 🟢 IN PROGRESS
     </td>
-
     <td width="50%" valign="top">
       <h3>🎮 TECH LORE</h3>
       A creative exploration of technology, trends and the stories behind them.
@@ -66,7 +65,6 @@
       <strong>STATUS:</strong> ✨ COMPLETED
     </td>
   </tr>
-
   <tr>
     <td width="50%" valign="top">
       <h3>🌼 POO (பூ)</h3>
@@ -74,7 +72,6 @@
       <br><br>
       <strong>STATUS:</strong> ✨ COMPLETED
     </td>
-
     <td width="50%" valign="top">
       <h3>🖼️ FRAMEEE</h3>
       A creative project showcasing my ideas and work.
