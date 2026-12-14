@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
+<rect width="1200" height="170" fill="#050505"/>
+<path d="M0 118H1200V170H0z" fill="#5a5efa"/><path d="M0 112H1200V120H0z" fill="#2fd78b"/>
+<g font-family="monospace" font-weight="bold" text-anchor="middle">
+ <text x="600" y="58" font-size="34" fill="#fe0192">THANKS FOR PLAYING!</text>
+ <text x="600" y="91" font-size="18" fill="#fdb3d7">SAVE GAME  •  KEEP BUILDING  •  SEE YOU NEXT LEVEL</text>
+ <text x="600" y="151" font-size="20" fill="#ffffff">PLAYER 01 — DHANUSHRI</text>
+</g>
+<g fill="#fdb3d7"><path d="M90 48h10v10H90zM100 38h10v10h-10zM110 48h10v10h-10zM100 58h10v10h-10z"/></g>
+<g fill="#fe0192"><path d="M1080 48h10v10h-10zM1090 38h10v10h-10zM1100 48h10v10h-10zM1090 58h10v10h-10z"/></g>
+</svg>
