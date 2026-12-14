@@ -14,12 +14,11 @@
 
 <p align="center">
   <strong>Hi, I'm Dhanushri!</strong><br/>
-  Artificial Intelligence & Machine Learning student · Developer · Curious builder
+  Artificial Intelligence & Machine Learning student 
 </p>
 
 <p align="center">
-  I enjoy building things, learning how software works, and exploring the intersection of
-  technology, design, and AI.
+  A little curious about everything and interested in like a lot of things.
 </p>
 
 <div align="center">
@@ -41,8 +40,6 @@
   <img src="https://img.shields.io/badge/HTML5-11111b?style=for-the-badge&logo=html5&logoColor=ff8b55" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS3-11111b?style=for-the-badge&logo=css3&logoColor=5a5efa" alt="CSS3"/>
   <img src="https://img.shields.io/badge/React-11111b?style=for-the-badge&logo=react&logoColor=61dafb" alt="React"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-11111b?style=for-the-badge&logo=tailwindcss&logoColor=5eead4" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/Firebase-11111b?style=for-the-badge&logo=firebase&logoColor=ffca28" alt="Firebase"/>
   <img src="https://img.shields.io/badge/Git-11111b?style=for-the-badge&logo=git&logoColor=ff8b55" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-11111b?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub"/>
 </p>
@@ -93,8 +90,6 @@
 - **Machine Learning Intern — SkillCraft Technology** (July 2026)
   - Built a house-price prediction model using Linear Regression.
   - Explored customer segmentation using K-Means Clustering.
-- **HP LIFE** — AI for Business Professionals.
-- **IBM SkillsBuild** — Introduction to Large Language Models.
 
 <div align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
